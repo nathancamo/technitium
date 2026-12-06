@@ -203,3 +203,5 @@ zmaticoo.com
 bucksense.com
 safedk.com
 kochava.com
+analytics.facebook.com
+connect.facebook.net
