@@ -205,3 +205,4 @@ safedk.com
 kochava.com
 analytics.facebook.com
 connect.facebook.net
+appsflyersdk.com
