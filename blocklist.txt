@@ -206,3 +206,16 @@ kochava.com
 analytics.facebook.com
 connect.facebook.net
 appsflyersdk.com
+launches.appsflyer.com
+register.appsflyer.com
+conversions.appsflyer.com
+inapps.appsflyer.com
+stats.appsflyer.com
+adrevenue.appsflyer.com
+sdk-services.appsflyer.com
+skadsdk.appsflyer.com
+analytics.cloud.unity3d.com
+analytics.uca.cloud.unity3d.com
+unity-metrics.cds.unity3d.com
+metrics-mgr.cds.unity3d.com
+perf-events.cloud.unity3d.com
