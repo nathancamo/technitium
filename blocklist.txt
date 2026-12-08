@@ -219,3 +219,4 @@ analytics.uca.cloud.unity3d.com
 unity-metrics.cds.unity3d.com
 metrics-mgr.cds.unity3d.com
 perf-events.cloud.unity3d.com
+imasdk.googleapis.com
