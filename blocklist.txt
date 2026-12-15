@@ -291,3 +291,8 @@ impression.appsflyer.com
 sdk.appsflyer.com
 track.appsflyer.com
 validate.appsflyer.com
+sdk.iad-01.braze.com
+sdk.iad-02.braze.com
+sdk.iad-03.braze.com
+sdk.iad-04.braze.com
+sdk.iad-05.braze.com
