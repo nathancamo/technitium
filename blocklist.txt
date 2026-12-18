@@ -303,3 +303,8 @@ sdk.iad-06.braze.com
 sdk.iad-08.braze.com
 pixel.facebook.com
 firebaselogging.googleapis.com
+admob.com
+adtrafficquality.google
+doubleclick.net
+mintegral.net
+vervegroupinc.net
